@@ -1,0 +1,4 @@
+id,timestamp,source,rating,feedback_text
+101,2025-06-01,app_store_review,5,This is a brilliant app, saved me so much time!
+102,2025-06-02,support_ticket,1,The payment screen just went blank and I don't know if my order went through.
+103,2025-06-03,survey_comment,3,It is alright, delivery was a bit late but products were fine.

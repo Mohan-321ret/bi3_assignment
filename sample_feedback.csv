@@ -1,0 +1,31 @@
+id,timestamp,source,rating,feedback_text
+1,2025-01-15,app_store_review,2,Money deducted but order failed to place
+2,05/12/2025,support_ticket,1,My refund is pending for 3 weeks now and no response from customer service
+3,Jan 10 2025,survey_comment,5,Great service and fast delivery! Very satisfied with my experience
+4,2025-01-20,app_store_review,1,App crashes every time I try to checkout. Extremely frustrating
+5,2025-01-22,support_ticket,2,Double charged for the same order twice. Need refund immediately
+6,2025-01-25,app_store_review,4,Good experience overall but delivery could be faster
+7,2025-02-01,support_ticket,1,Wrong item delivered. Ordered laptop but received headphones
+8,2025-02-03,app_store_review,2,Login keeps failing. OTP not receiving
+9,2025-02-05,survey_comment,3,Average experience. Nothing special about the app
+10,2025-02-10,support_ticket,1,Payment failed but money was deducted from my account
+11,2025-02-12,app_store_review,5,Amazing fast delivery! Got my order in 2 hours
+12,2025-02-15,support_ticket,1,Account got blocked without any reason. Cannot login
+13,2025-02-18,survey_comment,2,Customer support is very slow to respond. Waited 3 days
+14,2025-02-20,app_store_review,1,Refund not processed even after 4 weeks
+15,2025-02-22,support_ticket,3,Package was delayed by 5 days but eventually arrived
+16,2025-03-01,app_store_review,1,App is full of bugs. Cannot place order
+17,2025-03-05,survey_comment,4,Delivery was on time and packaging was good
+18,2025-03-08,support_ticket,1,Charged twice for subscription. Need immediate refund
+19,2025-03-10,app_store_review,2,Delivery partner called and then left without delivering
+20,2025-03-15,survey_comment,5,Excellent product quality and very responsive support team
+21,2025-01-15,app_store_review,2,Money deducted but order failed to place
+22,2025-01-16,support_ticket,1,test
+23,2025-01-17,app_store_review,3,...
+24,2025-01-18,survey_comment,2,aaaa
+25,2025-03-20,support_ticket,1,Gateway timeout during payment. Order not placed but money gone
+26,2025-03-22,app_store_review,2,Delivery is always late in my area
+27,2025-03-25,survey_comment,4,Good app but needs improvement in notification system
+28,2025-03-28,support_ticket,1,Staff was very rude when I called for complaint
+29,2025-04-01,app_store_review,3,Average delivery speed. Need improvement
+30,2025-04-05,survey_comment,1,Very poor experience. Will not recommend to anyone

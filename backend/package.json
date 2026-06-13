@@ -1,0 +1,13 @@
+{
+  "name": "customer-feedback-backend",
+  "version": "1.0.0",
+  "description": "Customer Feedback Intelligence System - Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["feedback", "ai", "analytics"],
+  "author": "",
+  "license": "ISC"
+}
